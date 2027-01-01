@@ -11,8 +11,8 @@
       "sha256": "1a1727cfa6ff651a99e9cc8cf2450d45a2945830b10482b520286cbb163cbb9e",
       "romUrl": "roms/cps1/1941.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/1941.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/1941.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/cps1/1941.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/1941.zip"
       ],
       "cover": "covers/cps1_1941.jpg",
       "desc": "CPS1 街机 · 1941: Counter Attack"
@@ -26,8 +26,8 @@
       "sha256": "6a0cdd062eda596b42359a46e7834e35d6b10bb46dbe113862be4e755fe23e6a",
       "romUrl": "roms/cps1/3wonders.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/3wonders.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/3wonders.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/cps1/3wonders.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/3wonders.zip"
       ],
       "cover": "covers/cps1_3wonders.jpg",
       "desc": "CPS1 街机 · Three Wonders"
@@ -41,8 +41,8 @@
       "sha256": "1a877e8ca8cb4aa75beb858dfef025eb29d7009975288a9c2c6611d42ce2c5e7",
       "romUrl": "roms/cps1/captcomm.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/captcomm.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/captcomm.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/cps1/captcomm.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/captcomm.zip"
       ],
       "cover": "covers/cps1_captcomm.jpg",
       "desc": "CPS1 街机 · Captain Commando"
@@ -56,8 +56,8 @@
       "sha256": "28647551533d5f3700783c1f48ea65134fd0f5aa7efe2dbc7973f24048a98725",
       "romUrl": "roms/cps1/cawing.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/cawing.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/cawing.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/cps1/cawing.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/cawing.zip"
       ],
       "cover": "covers/cps1_cawing.jpg",
       "desc": "CPS1 街机 · Carrier Air Wing"
@@ -71,8 +71,8 @@
       "sha256": "5cef98736fc2b08fb944de27870242adb526500cd076753aa46d1763cc3ec475",
       "romUrl": "roms/cps1/cworld2j.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/cworld2j.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/cworld2j.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/cps1/cworld2j.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/cworld2j.zip"
       ],
       "cover": "covers/cps1_cworld2j.jpg",
       "desc": "CPS1 街机 · Adventure Quiz Capcom World 2"
@@ -86,8 +86,8 @@
       "sha256": "2df84a9866115d2260799c0fb7dfad9f04f354c01920479f7034b7d93b62adaf",
       "romUrl": "roms/cps1/ffight.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/ffight.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/ffight.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/cps1/ffight.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/ffight.zip"
       ],
       "cover": "covers/cps1_ffight.jpg",
       "desc": "CPS1 街机 · Final Fight"
@@ -101,8 +101,8 @@
       "sha256": "5647aeebccf55fa7bbeb08e1d205483741447bf8a40e44f2a526f0c2b130a3f0",
       "romUrl": "roms/cps1/forgottn.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/forgottn.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/forgottn.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/cps1/forgottn.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/forgottn.zip"
       ],
       "cover": "covers/cps1_forgottn.jpg",
       "desc": "CPS1 街机 · Forgotten Worlds"
@@ -116,8 +116,8 @@
       "sha256": "992c4608d8f78047f633fb9ccba2ad7b58d6a9d50e2b212b0887fd93e1f14e81",
       "romUrl": "roms/cps1/ghouls.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/ghouls.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/ghouls.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/cps1/ghouls.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/ghouls.zip"
       ],
       "cover": "covers/cps1_ghouls.jpg",
       "desc": "CPS1 街机 · Ghouls'n Ghosts"
@@ -131,8 +131,8 @@
       "sha256": "512fd7cd4ceb08cf875b428f13e19aecd2053f24c3b5a72df1189835626400fa",
       "romUrl": "roms/cps1/knights.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/knights.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/knights.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/cps1/knights.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/knights.zip"
       ],
       "cover": "covers/cps1_knights.jpg",
       "desc": "CPS1 街机 · Knights of the Round"
@@ -146,8 +146,8 @@
       "sha256": "dc3de0d6e47ed14a85299cbea2c93ad69a872ae2d18039da944800e8b0129a08",
       "romUrl": "roms/cps1/kod.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/kod.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/kod.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/cps1/kod.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/kod.zip"
       ],
       "cover": "covers/cps1_kod.jpg",
       "desc": "CPS1 街机 · The King of Dragons"
@@ -161,8 +161,8 @@
       "sha256": "33df04234122aa4290f6b76ffc334027866f3295edb82995023a7c7a47759d9c",
       "romUrl": "roms/cps1/megaman.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/megaman.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/megaman.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/cps1/megaman.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/megaman.zip"
       ],
       "cover": "covers/cps1_megaman.jpg",
       "desc": "CPS1 街机 · Mega Man: The Power Battle"
@@ -176,8 +176,8 @@
       "sha256": "d42a2aaaa61f0bd5dd690e7cafd3502c06c9ea39d8275aa98a06aa8652b1ab41",
       "romUrl": "roms/cps1/mercs.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/mercs.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/mercs.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/cps1/mercs.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/mercs.zip"
       ],
       "cover": "covers/cps1_mercs.jpg",
       "desc": "CPS1 街机 · Mercs"
@@ -191,8 +191,8 @@
       "sha256": "d0dfd7a2bbebbfa2ee056396478c9d9cae228f864f055f58d260881e2a3623e2",
       "romUrl": "roms/cps1/msword.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/msword.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/msword.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/cps1/msword.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/msword.zip"
       ],
       "cover": "covers/cps1_msword.jpg",
       "desc": "CPS1 街机 · Magic Sword: Heroic Fantasy"
@@ -206,8 +206,8 @@
       "sha256": "a1071e09cd7258b276c2d00ede0ba856e18103f88f9ee746b00f96dcabc4da23",
       "romUrl": "roms/cps1/mtwins.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/mtwins.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/mtwins.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/cps1/mtwins.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/mtwins.zip"
       ],
       "cover": "covers/cps1_mtwins.jpg",
       "desc": "CPS1 街机 · Mega Twins / Chiki Chiki Boys"
@@ -221,8 +221,8 @@
       "sha256": "9c07d911d46c65749bdb458496e8c69c17a0b5f5f218f9dfea249dd73fef08db",
       "romUrl": "roms/cps1/nemo.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/nemo.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/nemo.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/cps1/nemo.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/nemo.zip"
       ],
       "cover": "covers/cps1_nemo.jpg",
       "desc": "CPS1 街机 · Nemo"
@@ -236,8 +236,8 @@
       "sha256": "d5ee4911bd5dacbfbe1abc57f9e4caea4e3f4ae9487d12748b16a146988accf2",
       "romUrl": "roms/cps1/pang3.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/pang3.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/pang3.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/cps1/pang3.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/pang3.zip"
       ],
       "cover": "covers/cps1_pang3.jpg",
       "desc": "CPS1 街机 · Pang! 3"
@@ -251,8 +251,8 @@
       "sha256": "9964eeadddc0667e29c1606287b1ee82292e88e8910868d6400a075295a72668",
       "romUrl": "roms/cps1/pnickj.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/pnickj.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/pnickj.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/cps1/pnickj.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/pnickj.zip"
       ],
       "cover": "covers/cps1_pnickj.jpg",
       "desc": "CPS1 街机 · Pnickies"
@@ -266,8 +266,8 @@
       "sha256": "29860bd36c900c1a5934a91e69830ea15c9c63431cbafca4bea9a99562524e4a",
       "romUrl": "roms/cps1/qad.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/qad.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/qad.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/cps1/qad.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/qad.zip"
       ],
       "cover": "covers/cps1_qad.jpg",
       "desc": "CPS1 街机 · Quiz & Dragons"
@@ -281,8 +281,8 @@
       "sha256": "6097bf7186e4f6a17c8c3976a0486fdfaca7ec6ed4f6c7fd9a276e9a8a74ba0c",
       "romUrl": "roms/cps1/qtono2.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/qtono2.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/qtono2.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/cps1/qtono2.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/qtono2.zip"
       ],
       "cover": "covers/cps1_qtono2.jpg",
       "desc": "CPS1 街机 · Quiz Tonosama no Yabou 2"
@@ -296,8 +296,8 @@
       "sha256": "c5b358f0a248dac343574ce4f325eb837741011f62c825b7b47544aac591fc99",
       "romUrl": "roms/cps1/strider.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/strider.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/strider.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/cps1/strider.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/strider.zip"
       ],
       "cover": "covers/cps1_strider.jpg",
       "desc": "CPS1 街机 · Strider"
@@ -311,8 +311,8 @@
       "sha256": "a5ce4d495cab21b8e57181a09a88d69dbd50d1e66afdde896392df81f6197af7",
       "romUrl": "roms/cps1/unsquad.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/unsquad.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/unsquad.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/cps1/unsquad.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/unsquad.zip"
       ],
       "cover": "covers/cps1_unsquad.jpg",
       "desc": "CPS1 街机 · U.N. Squadron"
@@ -326,8 +326,8 @@
       "sha256": "b10e066fefdb9813f15a1fdea689db529e66e1ee25471e98ec9365cb3dac0873",
       "romUrl": "roms/cps1/varth.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/varth.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/varth.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/cps1/varth.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/varth.zip"
       ],
       "cover": "covers/cps1_varth.jpg",
       "desc": "CPS1 街机 · Varth: Operation Thunderstorm"
@@ -341,8 +341,8 @@
       "sha256": "50ffe969048d26b6963f23287c15ce859787bdbd882612f81480ab11e912e627",
       "romUrl": "roms/cps1/willow.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/willow.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/willow.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/cps1/willow.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps1/willow.zip"
       ],
       "cover": "covers/cps1_willow.jpg",
       "desc": "CPS1 街机 · Willow"
@@ -356,8 +356,8 @@
       "sha256": "1f3d5c5dcbf64b8ac63c0f2e80b7a0d5253612147b465eae8cacff8ed4a2d289",
       "romUrl": "roms/cps2/Varth.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps2/Varth.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps2/Varth.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/cps2/Varth.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps2/Varth.zip"
       ],
       "cover": "covers/cps2_Varth.jpg",
       "desc": "CPS2 街机 · Varth: Operation Thunderstorm"
@@ -371,8 +371,8 @@
       "sha256": "6c6d0ad408901bc900c4f2019fc3e69366e1545d970437c1b7237b30665b91a5",
       "romUrl": "roms/cps2/csclub.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps2/csclub.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps2/csclub.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/cps2/csclub.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps2/csclub.zip"
       ],
       "cover": "covers/cps2_csclub.jpg",
       "desc": "CPS2 街机 · Capcom Sports Club"
@@ -386,8 +386,8 @@
       "sha256": "0bf12621d28e84d490203f6ebf41eb5e0b20d0cd174f72e2a5754c89b35338ac",
       "romUrl": "roms/cps2/ecofghtr.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps2/ecofghtr.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps2/ecofghtr.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/cps2/ecofghtr.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps2/ecofghtr.zip"
       ],
       "cover": "covers/cps2_ecofghtr.jpg",
       "desc": "CPS2 街机 · Eco Fighters"
@@ -401,8 +401,8 @@
       "sha256": "09d58ec07b7bce1e3939495b5dbab3757e6a672ed05d45cbcd9a14e0baf55871",
       "romUrl": "roms/cps2/megaman2.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps2/megaman2.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps2/megaman2.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/cps2/megaman2.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps2/megaman2.zip"
       ],
       "cover": "covers/cps2_megaman2.jpg",
       "desc": "CPS2 街机 · Mega Man 2: The Power Fighters"
@@ -416,8 +416,8 @@
       "sha256": "9e13fc3416f71413060f710b0685f293efe5661a3bdf4e3d629ea3042c89c6c9",
       "romUrl": "roms/cps2/mpangj.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps2/mpangj.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps2/mpangj.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/cps2/mpangj.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps2/mpangj.zip"
       ],
       "cover": "covers/cps2_mpangj.jpg",
       "desc": "CPS2 街机 · Mighty! Pang"
@@ -431,8 +431,8 @@
       "sha256": "f039f2514c9ebb109ab5637e96f64a15cc8f51fe27a914191e8b890146359040",
       "romUrl": "roms/cps2/qndream.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps2/qndream.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps2/qndream.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/cps2/qndream.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps2/qndream.zip"
       ],
       "cover": "covers/cps2_qndream.jpg",
       "desc": "CPS2 街机 · Quiz Nanairo Dreams"
@@ -446,8 +446,8 @@
       "sha256": "bc5558eced0c52ee4f5c356cfc67b88f836aa6e9eaf4792115b1f4d202c7ff4d",
       "romUrl": "roms/cps2/spf2t.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps2/spf2t.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps2/spf2t.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/cps2/spf2t.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/cps2/spf2t.zip"
       ],
       "cover": "covers/cps2_spf2t.jpg",
       "desc": "CPS2 街机 · Super Puzzle Fighter II Turbo"
@@ -461,8 +461,8 @@
       "sha256": "902914c1489a143b54743da230e0ff023a2df7fd18025575d4130185e4f53dfe",
       "romUrl": "roms/fc/fc_1942.nes",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/fc/fc_1942.nes",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/fc/fc_1942.nes"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/fc/fc_1942.nes",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/fc/fc_1942.nes"
       ],
       "cover": "covers/fc_1942.jpg",
       "desc": "小霸王/FC · 1942"
@@ -476,8 +476,8 @@
       "sha256": "789cea9066e8af96ed418dac87cb8eb50ac5266d6242662dcb0677d78c935de1",
       "romUrl": "roms/fc/fc_1944.nes",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/fc/fc_1944.nes",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/fc/fc_1944.nes"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/fc/fc_1944.nes",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/fc/fc_1944.nes"
       ],
       "cover": "covers/fc_1944.jpg",
       "desc": "小霸王/FC · 1944"
@@ -491,8 +491,8 @@
       "sha256": "4f265c4002fcab62b898c42ac5a48c9bf80e664d8231518661c8fea17e1835ee",
       "romUrl": "roms/fc/fc_bomberman.nes",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/fc/fc_bomberman.nes",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/fc/fc_bomberman.nes"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/fc/fc_bomberman.nes",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/fc/fc_bomberman.nes"
       ],
       "cover": "covers/fc_bomberman.jpg",
       "desc": "小霸王/FC · Bomberman"
@@ -506,8 +506,8 @@
       "sha256": "7a60fedbef65e6dec681525c17681e1e940f55534ff62e765d0ec15842eab422",
       "romUrl": "roms/fc/fc_castlevania.nes",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/fc/fc_castlevania.nes",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/fc/fc_castlevania.nes"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/fc/fc_castlevania.nes",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/fc/fc_castlevania.nes"
       ],
       "cover": "covers/fc_castlevania.jpg",
       "desc": "小霸王/FC · Castlevania"
@@ -521,8 +521,8 @@
       "sha256": "b903a9706220881b94b4d24d8fa64620332a870c1590cb827cef8e71ee05e21d",
       "romUrl": "roms/fc/fc_chipndale.nes",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/fc/fc_chipndale.nes",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/fc/fc_chipndale.nes"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/fc/fc_chipndale.nes",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/fc/fc_chipndale.nes"
       ],
       "cover": "covers/fc_chipndale.jpg",
       "desc": "小霸王/FC · Chip 'n Dale Rescue Rangers"
@@ -536,8 +536,8 @@
       "sha256": "69084b4fe18c505167f71ff48defe7d5f447ffff1a7025d1cb9ac4955fcbff70",
       "romUrl": "roms/fc/fc_contra.nes",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/fc/fc_contra.nes",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/fc/fc_contra.nes"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/fc/fc_contra.nes",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/fc/fc_contra.nes"
       ],
       "cover": "covers/fc_contra.jpg",
       "desc": "小霸王/FC · Contra"
@@ -551,8 +551,8 @@
       "sha256": "8760fff0de168d2fcd7c66259e41bc58e8cf41446dc9a12acf5b30f07c3c6097",
       "romUrl": "roms/fc/fc_doubledragon.nes",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/fc/fc_doubledragon.nes",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/fc/fc_doubledragon.nes"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/fc/fc_doubledragon.nes",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/fc/fc_doubledragon.nes"
       ],
       "cover": "covers/fc_doubledragon.jpg",
       "desc": "小霸王/FC · Double Dragon"
@@ -566,8 +566,8 @@
       "sha256": "f3a0c00f66f723ad10434046a898888e8320d4aec5e68b239b5538f1e676b487",
       "romUrl": "roms/fc/fc_goonies.nes",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/fc/fc_goonies.nes",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/fc/fc_goonies.nes"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/fc/fc_goonies.nes",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/fc/fc_goonies.nes"
       ],
       "cover": "covers/fc_goonies.jpg",
       "desc": "小霸王/FC · The Goonies II"
@@ -581,8 +581,8 @@
       "sha256": "06d1afbdc085b13197cc6283a9d1c12be1f8ade550d26e5ea87dcf6121ecc001",
       "romUrl": "roms/fc/fc_megaman2.nes",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/fc/fc_megaman2.nes",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/fc/fc_megaman2.nes"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/fc/fc_megaman2.nes",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/fc/fc_megaman2.nes"
       ],
       "cover": "covers/fc_megaman2.jpg",
       "desc": "小霸王/FC · Mega Man 2"
@@ -596,8 +596,8 @@
       "sha256": "2a804ddf939bccc61d833607e164cbf4d1a475eaaea76820931a0ae98fee4c2e",
       "romUrl": "roms/fc/fc_sanguozhi2.nes",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/fc/fc_sanguozhi2.nes",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/fc/fc_sanguozhi2.nes"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/fc/fc_sanguozhi2.nes",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/fc/fc_sanguozhi2.nes"
       ],
       "cover": "covers/fc_sanguozhi2.jpg",
       "desc": "小霸王/FC · Sangokushi II: Haou no Tairiku"
@@ -611,8 +611,8 @@
       "sha256": "b7272def123de587f433816588f797c7164a577a6a96c61955d74c7f9bca3c8f",
       "romUrl": "roms/fc/fc_supercontra.nes",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/fc/fc_supercontra.nes",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/fc/fc_supercontra.nes"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/fc/fc_supercontra.nes",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/fc/fc_supercontra.nes"
       ],
       "cover": "covers/fc_supercontra.jpg",
       "desc": "小霸王/FC · Super Contra"
@@ -626,8 +626,8 @@
       "sha256": "a42a98d58a72c6782f614ec6a6c4e15a2d1b053c48d3fd62e18a911dc6a6c5c9",
       "romUrl": "roms/fc/fc_supermario.nes",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/fc/fc_supermario.nes",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/fc/fc_supermario.nes"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/fc/fc_supermario.nes",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/fc/fc_supermario.nes"
       ],
       "cover": "covers/fc_supermario.jpg",
       "desc": "小霸王/FC · Super Mario Bros."
@@ -641,8 +641,8 @@
       "sha256": "8c556ef60dd3d55b6ea2e6c6d5dae460d808f021dc99368ffc90861ee6417f9b",
       "romUrl": "roms/fc/fc_tank.nes",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/fc/fc_tank.nes",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/fc/fc_tank.nes"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/fc/fc_tank.nes",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/fc/fc_tank.nes"
       ],
       "cover": "covers/fc_tank.jpg",
       "desc": "小霸王/FC · Battle City"
@@ -656,8 +656,8 @@
       "sha256": "8c2d24803049a9a834a81050137cab17734eec6943e3a3a3ab41946796768c94",
       "romUrl": "roms/fc/fc_tenshigokoku2.nes",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/fc/fc_tenshigokoku2.nes",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/fc/fc_tenshigokoku2.nes"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/fc/fc_tenshigokoku2.nes",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/fc/fc_tenshigokoku2.nes"
       ],
       "cover": "covers/fc_tenshigokoku2.jpg",
       "desc": "小霸王/FC · Destiny of an Emperor II"
@@ -671,8 +671,8 @@
       "sha256": "5952bfa92ef203df233e5e4ac315789824776232c1e38df9c3443de437bc4af8",
       "romUrl": "roms/neogeo/androdun.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/androdun.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/androdun.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/neogeo/androdun.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/androdun.zip"
       ],
       "cover": "covers/neogeo_androdun.jpg",
       "desc": "NeoGeo 街机 · Andro Dunos"
@@ -686,8 +686,8 @@
       "sha256": "255e35ee0a97e818fca8c1ad6af692d14bb85ca1cdbc5994802219bf884ab372",
       "romUrl": "roms/neogeo/bakatono.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/bakatono.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/bakatono.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/neogeo/bakatono.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/bakatono.zip"
       ],
       "cover": "covers/neogeo_bakatono.jpg",
       "desc": "NeoGeo 街机 · Bakatonosama Mahjong Manyuuki"
@@ -701,8 +701,8 @@
       "sha256": "40dbf84ffa676b69f17fbfe7b54df7b3b0c5830be8af53f414a348312bb60a6c",
       "romUrl": "roms/neogeo/bjourney.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/bjourney.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/bjourney.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/neogeo/bjourney.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/bjourney.zip"
       ],
       "cover": "covers/neogeo_bjourney.jpg",
       "desc": "NeoGeo 街机 · Blue's Journey / Raguy"
@@ -716,8 +716,8 @@
       "sha256": "cf320ad8255f2fbb905c1391efa88a9d5f44daee9394d77a0314fb63976456d9",
       "romUrl": "roms/neogeo/crsword.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/crsword.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/crsword.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/neogeo/crsword.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/crsword.zip"
       ],
       "cover": "covers/neogeo_crsword.jpg",
       "desc": "NeoGeo 街机 · Crossed Swords"
@@ -731,8 +731,8 @@
       "sha256": "b0f35b462fd05dd7ff5b723896a5e468a180adcff8ee77c77a06ae054dc89aa9",
       "romUrl": "roms/neogeo/diggerma.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/diggerma.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/diggerma.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/neogeo/diggerma.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/diggerma.zip"
       ],
       "cover": "covers/neogeo_diggerma.jpg",
       "desc": "NeoGeo 街机 · Digger Man"
@@ -746,8 +746,8 @@
       "sha256": "b1d0a2f88f5f26ec30b58d28aadbe0413ae9a729441148715da3760ac100e4f5",
       "romUrl": "roms/neogeo/eightman.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/eightman.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/eightman.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/neogeo/eightman.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/eightman.zip"
       ],
       "cover": "covers/neogeo_eightman.jpg",
       "desc": "NeoGeo 街机 · Eight Man"
@@ -761,8 +761,8 @@
       "sha256": "997c42b3fe20cdacaf584990fbace2e06d60637e99882fa1afdf8073911cb903",
       "romUrl": "roms/neogeo/flipshot.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/flipshot.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/flipshot.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/neogeo/flipshot.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/flipshot.zip"
       ],
       "cover": "covers/neogeo_flipshot.jpg",
       "desc": "NeoGeo 街机 · Battle Flip Shot"
@@ -776,8 +776,8 @@
       "sha256": "df46b03243a542be6ca7aa321896dd0c024709bea079653b11de1ce5e2f15950",
       "romUrl": "roms/neogeo/gururin.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/gururin.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/gururin.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/neogeo/gururin.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/gururin.zip"
       ],
       "cover": "covers/neogeo_gururin.jpg",
       "desc": "NeoGeo 街机 · Gururin"
@@ -791,8 +791,8 @@
       "sha256": "f20f0bf8dbdd3f8b3b2240bec5c038204f6adcbfe851ac7d112e26fd5a5550cf",
       "romUrl": "roms/neogeo/joyjoy.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/joyjoy.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/joyjoy.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/neogeo/joyjoy.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/joyjoy.zip"
       ],
       "cover": "covers/neogeo_joyjoy.jpg",
       "desc": "NeoGeo 街机 · Puzzled / Joy Joy Kid"
@@ -806,8 +806,8 @@
       "sha256": "1e433634a165f4ff842d3b90db9c6cdc2d12754efc33337c069ef44e5d73448c",
       "romUrl": "roms/neogeo/kof94.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/kof94.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/kof94.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/neogeo/kof94.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/kof94.zip"
       ],
       "cover": "covers/neogeo_kof94.jpg",
       "desc": "NeoGeo 街机 · The King of Fighters '94"
@@ -821,8 +821,8 @@
       "sha256": "2493998bb2be77cce51363592d84c2ec0f9d5a2ef9739d7f4c2d79cdb1e84237",
       "romUrl": "roms/neogeo/kof95.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/kof95.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/kof95.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/neogeo/kof95.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/kof95.zip"
       ],
       "cover": "covers/neogeo_kof95.jpg",
       "desc": "NeoGeo 街机 · The King of Fighters '95"
@@ -836,8 +836,8 @@
       "sha256": "16e55d2699ba74f8caefc4a9be75d01a88adb6cb0c41c8d00977aad22eca8d98",
       "romUrl": "roms/neogeo/kof96.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/kof96.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/kof96.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/neogeo/kof96.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/kof96.zip"
       ],
       "cover": "covers/neogeo_kof96.jpg",
       "desc": "NeoGeo 街机 · The King of Fighters '96"
@@ -851,8 +851,8 @@
       "sha256": "804f892924d4650545d3ea2d19fb85670094dc46db882fecaf3e03009e2c4b9f",
       "romUrl": "roms/neogeo/kof97.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/kof97.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/kof97.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/neogeo/kof97.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/kof97.zip"
       ],
       "cover": "covers/neogeo_kof97.jpg",
       "desc": "NeoGeo 街机 · The King of Fighters '97"
@@ -866,8 +866,8 @@
       "sha256": "16190e6ee228122a2b3feac5722825dfde74c33824eee68c6271376fb2de1556",
       "romUrl": "roms/neogeo/kof98.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/kof98.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/kof98.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/neogeo/kof98.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/kof98.zip"
       ],
       "cover": "covers/neogeo_kof98.jpg",
       "desc": "NeoGeo 街机 · The King of Fighters '98 - Dream Match Never Ends"
@@ -881,8 +881,8 @@
       "sha256": "fcd750bb058ad55f0ace992cf2e2bb9881a257416fa46713d40c48feff8b78d4",
       "romUrl": "roms/neogeo/lbowling.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/lbowling.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/lbowling.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/neogeo/lbowling.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/lbowling.zip"
       ],
       "cover": "covers/neogeo_lbowling.jpg",
       "desc": "NeoGeo 街机 · League Bowling"
@@ -896,8 +896,8 @@
       "sha256": "adab0ab82df839f8854a5e62251efe498e33c72cec41303daa13a4325c828e95",
       "romUrl": "roms/neogeo/legendos.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/legendos.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/legendos.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/neogeo/legendos.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/legendos.zip"
       ],
       "cover": "covers/neogeo_legendos.jpg",
       "desc": "NeoGeo 街机 · Legend of Success Joe / Ashita no Joe Densetsu"
@@ -911,8 +911,8 @@
       "sha256": "a11faa4b3db39bb3e355e3ac7f4cbf4e51887be61670502af248e08550563b00",
       "romUrl": "roms/neogeo/lresort.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/lresort.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/lresort.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/neogeo/lresort.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/lresort.zip"
       ],
       "cover": "covers/neogeo_lresort.jpg",
       "desc": "NeoGeo 街机 · Last Resort"
@@ -926,8 +926,8 @@
       "sha256": "652a54d5f8590bd820b3a776521e473ad6fb7479db6e0543aee7c016c862d80b",
       "romUrl": "roms/neogeo/mahretsu.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/mahretsu.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/mahretsu.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/neogeo/mahretsu.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/mahretsu.zip"
       ],
       "cover": "covers/neogeo_mahretsu.jpg",
       "desc": "NeoGeo 街机 · Mahjong Kyo Retsuden"
@@ -941,8 +941,8 @@
       "sha256": "9aec38e75813461a04282a7171ee8638badd8876f8c6334178c57475e151710e",
       "romUrl": "roms/neogeo/minasan.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/minasan.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/minasan.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/neogeo/minasan.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/minasan.zip"
       ],
       "cover": "covers/neogeo_minasan.jpg",
       "desc": "NeoGeo 街机 · Minasan no Okagesamadesu! Dai Sugoroku Taikai"
@@ -956,8 +956,8 @@
       "sha256": "dd8de871c13e2369a4750433745b63c567c9f6ea72e44ebfa02a23513de76092",
       "romUrl": "roms/neogeo/neogeo.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/neogeo.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/neogeo.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/neogeo/neogeo.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/neogeo.zip"
       ],
       "cover": "covers/neogeo_neogeo.jpg",
       "desc": "NeoGeo 街机 · Neo Geo MVS system"
@@ -971,8 +971,8 @@
       "sha256": "ef128fe0549bac08334012eaf2bf4397764657f3497abe3b4bfcc70ffc6978fb",
       "romUrl": "roms/neogeo/neomrdo.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/neomrdo.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/neomrdo.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/neogeo/neomrdo.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/neomrdo.zip"
       ],
       "cover": "covers/neogeo_neomrdo.jpg",
       "desc": "NeoGeo 街机 · Neo Mr. Do!"
@@ -986,8 +986,8 @@
       "sha256": "05e64214a7633e47cc3b528de444f16bf4c6b101c4f991dba27b78ab832fcb84",
       "romUrl": "roms/neogeo/neonopon.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/neonopon.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/neonopon.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/neogeo/neonopon.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/neonopon.zip"
       ],
       "cover": "covers/neogeo_neonopon.jpg",
       "desc": "NeoGeo 街机 · Neo No Panepon"
@@ -1001,8 +1001,8 @@
       "sha256": "65042b7864e2106a1e6dfbc1cdeeb8b4b032c7be148c4bbbe58b16eecfd57acb",
       "romUrl": "roms/neogeo/neopong.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/neopong.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/neopong.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/neogeo/neopong.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/neopong.zip"
       ],
       "cover": "covers/neogeo_neopong.jpg",
       "desc": "NeoGeo 街机 · Neo Pong"
@@ -1016,8 +1016,8 @@
       "sha256": "b78c475b39bc3ee2563cde914c21dceffcdabf1753c1382d730f220610ec7d53",
       "romUrl": "roms/neogeo/panicbom.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/panicbom.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/panicbom.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/neogeo/panicbom.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/panicbom.zip"
       ],
       "cover": "covers/neogeo_panicbom.jpg",
       "desc": "NeoGeo 街机 · Panic Bomber"
@@ -1031,8 +1031,8 @@
       "sha256": "bb7382636d0a23876de0f6f1c0ee53fa7a74d033016448ee2fad02e392cf39b8",
       "romUrl": "roms/neogeo/pbobblen.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/pbobblen.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/pbobblen.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/neogeo/pbobblen.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/pbobblen.zip"
       ],
       "cover": "covers/neogeo_pbobblen.jpg",
       "desc": "NeoGeo 街机 · Puzzle Bobble / Bust-A-Move"
@@ -1046,8 +1046,8 @@
       "sha256": "ba7db26436c8fe5c39d9d04ff645b2b13a11669acf7a20e7a88c53806f72eb87",
       "romUrl": "roms/neogeo/puzzledp.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/puzzledp.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/puzzledp.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/neogeo/puzzledp.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/puzzledp.zip"
       ],
       "cover": "covers/neogeo_puzzledp.jpg",
       "desc": "NeoGeo 街机 · Puzzle De Pon!"
@@ -1061,8 +1061,8 @@
       "sha256": "5983ceb4c4b8b413eb07742d9ba5180d5ad28d7a7f3d57c086bf85913c794644",
       "romUrl": "roms/neogeo/quizdais.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/quizdais.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/quizdais.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/neogeo/quizdais.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/quizdais.zip"
       ],
       "cover": "covers/neogeo_quizdais.jpg",
       "desc": "NeoGeo 街机 · Quiz Daisousa Sen"
@@ -1076,8 +1076,8 @@
       "sha256": "e18ca5aad49cc778c5061f873f96bbb64537407c5a529f3a2fff90a7aa39ea6b",
       "romUrl": "roms/neogeo/trally.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/trally.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/trally.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/neogeo/trally.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/trally.zip"
       ],
       "cover": "covers/neogeo_trally.jpg",
       "desc": "NeoGeo 街机 · Thrash Rally"
@@ -1091,8 +1091,8 @@
       "sha256": "39adc5c9d99ec08a519d5da717282d006da218d131bd7579f07dc36527b9c1b9",
       "romUrl": "roms/neogeo/vliner.zip",
       "mirrors": [
-        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/vliner.zip",
-        "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/vliner.zip"
+        "https://fastly.jsdelivr.net/gh/jycao2/hongguoTV-games@main/roms/neogeo/vliner.zip",
+        "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/roms/neogeo/vliner.zip"
       ],
       "cover": "covers/neogeo_vliner.jpg",
       "desc": "NeoGeo 街机 · V-Liner"
