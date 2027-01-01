@@ -1,0 +1,406 @@
+{
+  "version": 1,
+  "note": "内置在线游戏库：收录可合法分发的开源/自制 NES 游戏（真实 ROM 与封面地址，主要来源 nesdev-org/homebrew-db，以及 zorchenhimer/nes-runner、xram64/falling-nes、sebastiandine/openNES-Snake、bfirsh/jsnes-web、BinBashBanana/webretro）。ROM 默认不下载到本地，点击「下载」后才保存到应用内；可编辑本文件加入自己的条目，或在 App 内「设置目录」接入远端目录。",
+  "games": [
+    {
+      "id": "hb_240p_test_suite",
+      "title": "240p Test Suite",
+      "platform": "fc",
+      "players": 1,
+      "size": 65552,
+      "sha256": "a1739d0a80b36ec0dd1676de9e8734c8ca9662d8020f7eabfb9392fe10f205d7",
+      "romUrl": "https://cdn.jsdelivr.net/gh/nesdev-org/homebrew-db@master/entries/240p-test-suite/240pee.nes",
+      "mirrors": [
+        "https://raw.githubusercontent.com/nesdev-org/homebrew-db/master/entries/240p-test-suite/240pee.nes"
+      ],
+      "cover": "https://cdn.jsdelivr.net/gh/nesdev-org/homebrew-db@master/entries/240p-test-suite/240pee-mainmenu.png",
+      "desc": "开源测试工具 · GPL-2.0-or-later"
+    },
+    {
+      "id": "hb_annalog",
+      "title": "Annalog",
+      "platform": "fc",
+      "players": 1,
+      "size": 393232,
+      "sha256": "4f485e6583b3543ec6976c618c0bcfccd2a164ed7018cf92ff8c0f27b507061d",
+      "romUrl": "https://cdn.jsdelivr.net/gh/nesdev-org/homebrew-db@master/entries/annalog/annalog.nes",
+      "mirrors": [
+        "https://raw.githubusercontent.com/nesdev-org/homebrew-db/master/entries/annalog/annalog.nes"
+      ],
+      "cover": "https://cdn.jsdelivr.net/gh/nesdev-org/homebrew-db@master/entries/annalog/screenshot1.png",
+      "desc": "Homebrew 自制 · {'name': 'Matthew Steele', 'link': 'https://mdsteele.games/', 'role': 'design, programming, music'}, {'name': 'Jon Moran', 'role': 'music'}, {'name': 'The Retro Room', 'link': 'https://theretroroomgames.com/', 'role': 'publisher'} · GPL-3.0-or-later"
+    },
+    {
+      "id": "hb_croom",
+      "title": "Concentration Room",
+      "platform": "fc",
+      "players": 1,
+      "size": 24592,
+      "sha256": "9b0b1e9b14b07a2e69db287e04f711e16af42b6cc85523b66bdfa640df80507a",
+      "romUrl": "https://cdn.jsdelivr.net/gh/nesdev-org/homebrew-db@master/entries/croom/croom.nes",
+      "mirrors": [
+        "https://raw.githubusercontent.com/nesdev-org/homebrew-db/master/entries/croom/croom.nes"
+      ],
+      "cover": "https://cdn.jsdelivr.net/gh/nesdev-org/homebrew-db@master/entries/croom/croom-title.png",
+      "desc": "Homebrew 自制 · Damian Yerrick · GPL-3.0-or-later"
+    },
+    {
+      "id": "hb_cybercoaster",
+      "title": "Cybercoaster",
+      "platform": "fc",
+      "players": 1,
+      "size": 49168,
+      "sha256": "40a7631e1ae15b2120437f080b623ea23c11d475429d568f11d33b0f80e234b1",
+      "romUrl": "https://cdn.jsdelivr.net/gh/nesdev-org/homebrew-db@master/entries/cybercoaster/cybercoaster.nes",
+      "mirrors": [
+        "https://raw.githubusercontent.com/nesdev-org/homebrew-db/master/entries/cybercoaster/cybercoaster.nes"
+      ],
+      "cover": "https://cdn.jsdelivr.net/gh/nesdev-org/homebrew-db@master/entries/cybercoaster/cybercoaster_000.png",
+      "desc": "Homebrew 自制 · Fizzer & noby · CC-BY-4.0"
+    },
+    {
+      "id": "hb_irritating_ship",
+      "title": "Irritating Ship",
+      "platform": "fc",
+      "players": 1,
+      "size": 40976,
+      "sha256": "9733b482fc403dc179b0a4c58f49b9ed31d8ddfa53b3b742d7e57feca5e5faf7",
+      "romUrl": "https://cdn.jsdelivr.net/gh/nesdev-org/homebrew-db@master/entries/irritating-ship/irritating-ship-NESdev-Compo-2022.nes",
+      "mirrors": [
+        "https://raw.githubusercontent.com/nesdev-org/homebrew-db/master/entries/irritating-ship/irritating-ship-NESdev-Compo-2022.nes"
+      ],
+      "cover": "https://cdn.jsdelivr.net/gh/nesdev-org/homebrew-db@master/entries/irritating-ship/001-title.png",
+      "desc": "Homebrew 自制 · Fiskbit"
+    },
+    {
+      "id": "hb_johnybot_chessnovice",
+      "title": "Chessnovice",
+      "platform": "fc",
+      "players": 1,
+      "size": 40976,
+      "sha256": "cbbfdc17276de8546497842d678be294824a027218446f90779ee3b1e595c783",
+      "romUrl": "https://cdn.jsdelivr.net/gh/nesdev-org/homebrew-db@master/entries/johnybot_chessnovice/files/chessnovice.nes",
+      "mirrors": [
+        "https://raw.githubusercontent.com/nesdev-org/homebrew-db/master/entries/johnybot_chessnovice/files/chessnovice.nes"
+      ],
+      "cover": "https://cdn.jsdelivr.net/gh/nesdev-org/homebrew-db@master/entries/johnybot_chessnovice/cover.png",
+      "desc": "Homebrew 自制 · Johnybot"
+    },
+    {
+      "id": "hb_johnybot_color_match_combat",
+      "title": "Color Match Combat",
+      "platform": "fc",
+      "players": 1,
+      "size": 40976,
+      "sha256": "4ee26d5b495477a85a91bba6478dea7220ba431ee8210d981e0ddc7c5021d921",
+      "romUrl": "https://cdn.jsdelivr.net/gh/nesdev-org/homebrew-db@master/entries/johnybot_color-match-combat/files/color-match-combat.nes",
+      "mirrors": [
+        "https://raw.githubusercontent.com/nesdev-org/homebrew-db/master/entries/johnybot_color-match-combat/files/color-match-combat.nes"
+      ],
+      "cover": "https://cdn.jsdelivr.net/gh/nesdev-org/homebrew-db@master/entries/johnybot_color-match-combat/cover.png",
+      "desc": "Homebrew 自制 · Johnybot"
+    },
+    {
+      "id": "hb_johnybot_dig",
+      "title": "DIG",
+      "platform": "fc",
+      "players": 1,
+      "size": 24592,
+      "sha256": "0046976bd2c17844908468252a5426e7165f5f217262c52c6a0e341404e80675",
+      "romUrl": "https://cdn.jsdelivr.net/gh/nesdev-org/homebrew-db@master/entries/johnybot_dig/files/dig.nes",
+      "mirrors": [
+        "https://raw.githubusercontent.com/nesdev-org/homebrew-db/master/entries/johnybot_dig/files/dig.nes"
+      ],
+      "cover": "https://cdn.jsdelivr.net/gh/nesdev-org/homebrew-db@master/entries/johnybot_dig/cover.png",
+      "desc": "Homebrew 自制 · Johnybot"
+    },
+    {
+      "id": "hb_johnybot_enter_password",
+      "title": "Enter Password",
+      "platform": "fc",
+      "players": 1,
+      "size": 40976,
+      "sha256": "6d7317595000add8d0b78555d68c3cc1e01de78f234b219cb0560e7df958b2cd",
+      "romUrl": "https://cdn.jsdelivr.net/gh/nesdev-org/homebrew-db@master/entries/johnybot_enter-password/files/typing.nes",
+      "mirrors": [
+        "https://raw.githubusercontent.com/nesdev-org/homebrew-db/master/entries/johnybot_enter-password/files/typing.nes"
+      ],
+      "cover": "https://cdn.jsdelivr.net/gh/nesdev-org/homebrew-db@master/entries/johnybot_enter-password/cover.png",
+      "desc": "Homebrew 自制 · Johnybot"
+    },
+    {
+      "id": "hb_johnybot_guild_quest",
+      "title": "Guild Quest",
+      "platform": "fc",
+      "players": 1,
+      "size": 49168,
+      "sha256": "ac31292c6436c7373a7e0a2600f7186a0ca2eb49730726e568c6ecce8829c87e",
+      "romUrl": "https://cdn.jsdelivr.net/gh/nesdev-org/homebrew-db@master/entries/johnybot_guild-quest/files/guild_quest.nes",
+      "mirrors": [
+        "https://raw.githubusercontent.com/nesdev-org/homebrew-db/master/entries/johnybot_guild-quest/files/guild_quest.nes"
+      ],
+      "cover": "https://cdn.jsdelivr.net/gh/nesdev-org/homebrew-db@master/entries/johnybot_guild-quest/cover.png",
+      "desc": "Homebrew 自制 · Johnybot"
+    },
+    {
+      "id": "hb_johnybot_heist",
+      "title": "Heist",
+      "platform": "fc",
+      "players": 1,
+      "size": 40976,
+      "sha256": "747253ce0e02fab06c536b2c3a0f2326922fafb57fb3d77553fecd152e97d1e9",
+      "romUrl": "https://cdn.jsdelivr.net/gh/nesdev-org/homebrew-db@master/entries/johnybot_heist/files/heist.nes",
+      "mirrors": [
+        "https://raw.githubusercontent.com/nesdev-org/homebrew-db/master/entries/johnybot_heist/files/heist.nes"
+      ],
+      "cover": "https://cdn.jsdelivr.net/gh/nesdev-org/homebrew-db@master/entries/johnybot_heist/cover.png",
+      "desc": "Homebrew 自制 · Johnybot"
+    },
+    {
+      "id": "hb_johnybot_kart_racer",
+      "title": "Kart Racer",
+      "platform": "fc",
+      "players": 1,
+      "size": 40976,
+      "sha256": "d32be81f5b6068fc063dab40171a5c4d209c6dd67a7cb997ac4d06ff6c8ed3e7",
+      "romUrl": "https://cdn.jsdelivr.net/gh/nesdev-org/homebrew-db@master/entries/johnybot_kart-racer/files/kart_racer.nes",
+      "mirrors": [
+        "https://raw.githubusercontent.com/nesdev-org/homebrew-db/master/entries/johnybot_kart-racer/files/kart_racer.nes"
+      ],
+      "cover": "https://cdn.jsdelivr.net/gh/nesdev-org/homebrew-db@master/entries/johnybot_kart-racer/cover.png",
+      "desc": "Homebrew 自制 · Johnybot"
+    },
+    {
+      "id": "hb_johnybot_nes_dvd_screensaver",
+      "title": "DVD Screensaver for NES",
+      "platform": "fc",
+      "players": 1,
+      "size": 24592,
+      "sha256": "16b578a645d7126401fd43ca6587b3602960d379729ec5aca5a265e72deedc3b",
+      "romUrl": "https://cdn.jsdelivr.net/gh/nesdev-org/homebrew-db@master/entries/johnybot_nes-dvd-screensaver/files/dvd.nes",
+      "mirrors": [
+        "https://raw.githubusercontent.com/nesdev-org/homebrew-db/master/entries/johnybot_nes-dvd-screensaver/files/dvd.nes"
+      ],
+      "cover": "https://cdn.jsdelivr.net/gh/nesdev-org/homebrew-db@master/entries/johnybot_nes-dvd-screensaver/cover.png",
+      "desc": "Homebrew 自制 · Johnybot"
+    },
+    {
+      "id": "hb_johnybot_quarti",
+      "title": "Quarti",
+      "platform": "fc",
+      "players": 1,
+      "size": 40976,
+      "sha256": "a0a39fc9d8074cae98d9a3f5c7177071463150b77951d454e4186826d905d5e6",
+      "romUrl": "https://cdn.jsdelivr.net/gh/nesdev-org/homebrew-db@master/entries/johnybot_quarti/files/quarti.nes",
+      "mirrors": [
+        "https://raw.githubusercontent.com/nesdev-org/homebrew-db/master/entries/johnybot_quarti/files/quarti.nes"
+      ],
+      "cover": "https://cdn.jsdelivr.net/gh/nesdev-org/homebrew-db@master/entries/johnybot_quarti/cover.png",
+      "desc": "Homebrew 自制 · Johnybot"
+    },
+    {
+      "id": "hb_johnybot_sudoku_23",
+      "title": "SUDOKU 23",
+      "platform": "fc",
+      "players": 1,
+      "size": 40976,
+      "sha256": "74966cd60ac3e4fbfe9ecf0fbe263bf021accf693603a893fc1e6b9acbfec2a9",
+      "romUrl": "https://cdn.jsdelivr.net/gh/nesdev-org/homebrew-db@master/entries/johnybot_sudoku-23/files/sudoku.nes",
+      "mirrors": [
+        "https://raw.githubusercontent.com/nesdev-org/homebrew-db/master/entries/johnybot_sudoku-23/files/sudoku.nes"
+      ],
+      "cover": "https://cdn.jsdelivr.net/gh/nesdev-org/homebrew-db@master/entries/johnybot_sudoku-23/cover.png",
+      "desc": "Homebrew 自制 · Johnybot"
+    },
+    {
+      "id": "hb_johnybot_super_snake_off",
+      "title": "Super Snake Off",
+      "platform": "fc",
+      "players": 1,
+      "size": 24592,
+      "sha256": "3e93e0fb8c4908e5aeae090a82365a3853562b329b4a0db0da58eb59c257d98f",
+      "romUrl": "https://cdn.jsdelivr.net/gh/nesdev-org/homebrew-db@master/entries/johnybot_super-snake-off/files/SnakeOff.nes",
+      "mirrors": [
+        "https://raw.githubusercontent.com/nesdev-org/homebrew-db/master/entries/johnybot_super-snake-off/files/SnakeOff.nes"
+      ],
+      "cover": "https://cdn.jsdelivr.net/gh/nesdev-org/homebrew-db@master/entries/johnybot_super-snake-off/cover.png",
+      "desc": "Homebrew 自制 · Johnybot"
+    },
+    {
+      "id": "hb_johnybot_tiny_golf",
+      "title": "Tiny Golf",
+      "platform": "fc",
+      "players": 1,
+      "size": 24592,
+      "sha256": "dea19de0b7c1ac55a8c93e4c314bd020711c6c601b2190ac99d539746eb1fbc7",
+      "romUrl": "https://cdn.jsdelivr.net/gh/nesdev-org/homebrew-db@master/entries/johnybot_tiny-golf/files/golf.nes",
+      "mirrors": [
+        "https://raw.githubusercontent.com/nesdev-org/homebrew-db/master/entries/johnybot_tiny-golf/files/golf.nes"
+      ],
+      "cover": "https://cdn.jsdelivr.net/gh/nesdev-org/homebrew-db@master/entries/johnybot_tiny-golf/cover.png",
+      "desc": "Homebrew 自制 · Johnybot"
+    },
+    {
+      "id": "hb_johnybot_treasure_hunt",
+      "title": "Treasure Hunt",
+      "platform": "fc",
+      "players": 1,
+      "size": 40976,
+      "sha256": "0c38db0a5f26d49abb97339ab5bd91b7506dcb486f55202d65278ac891ba5d5b",
+      "romUrl": "https://cdn.jsdelivr.net/gh/nesdev-org/homebrew-db@master/entries/johnybot_treasure-hunt/files/treasurehunt.nes",
+      "mirrors": [
+        "https://raw.githubusercontent.com/nesdev-org/homebrew-db/master/entries/johnybot_treasure-hunt/files/treasurehunt.nes"
+      ],
+      "cover": "https://cdn.jsdelivr.net/gh/nesdev-org/homebrew-db@master/entries/johnybot_treasure-hunt/cover.png",
+      "desc": "Homebrew 自制 · Multiple authors"
+    },
+    {
+      "id": "hb_novathesquirrel",
+      "title": "Nova the Squirrel",
+      "platform": "fc",
+      "players": 1,
+      "size": 262160,
+      "sha256": "e4780e90b9d1587489bfb797d2ca395be21371ea9262fa9f87f99324ec6960ab",
+      "romUrl": "https://cdn.jsdelivr.net/gh/nesdev-org/homebrew-db@master/entries/novathesquirrel/nova.nes",
+      "mirrors": [
+        "https://raw.githubusercontent.com/nesdev-org/homebrew-db/master/entries/novathesquirrel/nova.nes"
+      ],
+      "cover": "https://cdn.jsdelivr.net/gh/nesdev-org/homebrew-db@master/entries/novathesquirrel/1.png",
+      "desc": "Homebrew 自制 · Nova Squirrel · GPL-3.0-or-later"
+    },
+    {
+      "id": "hb_plourples_helmet_nes",
+      "title": "Helmet (Game & Watch) on NES",
+      "platform": "fc",
+      "players": 2,
+      "size": 40976,
+      "sha256": "abb0c8ba37028214fc79581c7fbc79ec3126685a27505d703ead622dc0c26274",
+      "romUrl": "https://cdn.jsdelivr.net/gh/nesdev-org/homebrew-db@master/entries/plourples_helmet-nes/files/helmet.nes",
+      "mirrors": [
+        "https://raw.githubusercontent.com/nesdev-org/homebrew-db/master/entries/plourples_helmet-nes/files/helmet.nes"
+      ],
+      "cover": "https://cdn.jsdelivr.net/gh/nesdev-org/homebrew-db@master/entries/plourples_helmet-nes/cover.png",
+      "desc": "Homebrew 自制 · plourples"
+    },
+    {
+      "id": "hb_rhde",
+      "title": "RHDE: Furniture Fight",
+      "platform": "fc",
+      "players": 2,
+      "size": 32784,
+      "sha256": "b2c4748a5b3651e393572046daf126213653b58b55472cdfdf4b863834dd0241",
+      "romUrl": "https://cdn.jsdelivr.net/gh/nesdev-org/homebrew-db@master/entries/rhde/rhde.nes",
+      "mirrors": [
+        "https://raw.githubusercontent.com/nesdev-org/homebrew-db/master/entries/rhde/rhde.nes"
+      ],
+      "cover": "https://cdn.jsdelivr.net/gh/nesdev-org/homebrew-db@master/entries/rhde/rhde-title.png",
+      "desc": "Homebrew 自制 · Damian Yerrick · FSFAP"
+    },
+    {
+      "id": "hb_thwaite",
+      "title": "Thwaite",
+      "platform": "fc",
+      "players": 2,
+      "size": 24592,
+      "sha256": "80e0918ea17577477c2f1b16beefadf457f207931ffbeae7612d8d230f999843",
+      "romUrl": "https://cdn.jsdelivr.net/gh/nesdev-org/homebrew-db@master/entries/thwaite/thwaite128.nes",
+      "mirrors": [
+        "https://raw.githubusercontent.com/nesdev-org/homebrew-db/master/entries/thwaite/thwaite128.nes"
+      ],
+      "cover": "https://cdn.jsdelivr.net/gh/nesdev-org/homebrew-db@master/entries/thwaite/thwaite-title.png",
+      "desc": "Homebrew 自制 · Damian Yerrick · GPL-3.0-or-later"
+    },
+    {
+      "id": "hb_wrymouth_my_dvd_logo_daycare",
+      "title": "My DVD Logo Daycare!",
+      "platform": "fc",
+      "players": 1,
+      "size": 40976,
+      "sha256": "4579edde3dc1674e2f40f25a8df1b711745e04e79906a27a03b017a0394e5ab7",
+      "romUrl": "https://cdn.jsdelivr.net/gh/nesdev-org/homebrew-db@master/entries/wrymouth_my-dvd-logo-daycare/files/dvd_logo.nes",
+      "mirrors": [
+        "https://raw.githubusercontent.com/nesdev-org/homebrew-db/master/entries/wrymouth_my-dvd-logo-daycare/files/dvd_logo.nes"
+      ],
+      "cover": "https://cdn.jsdelivr.net/gh/nesdev-org/homebrew-db@master/entries/wrymouth_my-dvd-logo-daycare/cover.png",
+      "desc": "Homebrew 自制 · Wrymouth"
+    },
+    {
+      "id": "hb_zap_ruder",
+      "title": "Zap Ruder",
+      "platform": "fc",
+      "players": 1,
+      "size": 24592,
+      "sha256": "dc007ccbeeb8aebe19e8ec08091c0a1140a22254804d7443dc82f3b955934d8b",
+      "romUrl": "https://cdn.jsdelivr.net/gh/nesdev-org/homebrew-db@master/entries/zap-ruder/ruder.nes",
+      "mirrors": [
+        "https://raw.githubusercontent.com/nesdev-org/homebrew-db/master/entries/zap-ruder/ruder.nes"
+      ],
+      "cover": "https://cdn.jsdelivr.net/gh/nesdev-org/homebrew-db@master/entries/zap-ruder/ruder-title.png",
+      "desc": "Homebrew 自制 · Damian Yerrick · Zlib"
+    },
+    {
+      "id": "ex_lj65",
+      "title": "Lj65",
+      "platform": "fc",
+      "players": 1,
+      "size": 24592,
+      "sha256": "b38e0b3fe7351966ae091fd05348c4ddf3f0d71c4c80062c2cd0147078595afb",
+      "romUrl": "https://raw.githubusercontent.com/bfirsh/jsnes-web/main/public/roms/lj65/lj65.nes",
+      "mirrors": [
+        "https://raw.githubusercontent.com/bfirsh/jsnes-web/main/public/roms/lj65/README.txt"
+      ],
+      "cover": "",
+      "desc": "Damian Yerrick 开源消除游戏 · GPL-3.0"
+    },
+    {
+      "id": "ex_open_nes_snake",
+      "title": "openNES-Snake",
+      "platform": "fc",
+      "players": 1,
+      "size": 24592,
+      "sha256": "71792a9b4e4db52fb60df4633400301fac8f244f802b88d336b58e079c75acc7",
+      "romUrl": "https://github.com/sebastiandine/openNES-Snake/releases/download/v1.0.9/openNES-Snake-1.0.9.nes",
+      "mirrors": [],
+      "cover": "",
+      "desc": "经典贪吃蛇 · Zlib"
+    },
+    {
+      "id": "ex_falling",
+      "title": "Falling",
+      "platform": "fc",
+      "players": 1,
+      "size": 40976,
+      "sha256": "e22b947542c2d7e595bf84725b333be7af8189c5965b9c53e356a249c7d79943",
+      "romUrl": "https://raw.githubusercontent.com/xram64/falling-nes/master/falling.nes",
+      "mirrors": [
+        "https://raw.githubusercontent.com/xram64/falling-nes/master/falling.nes"
+      ],
+      "cover": "",
+      "desc": "开源自制坠落躲避游戏 · MIT"
+    },
+    {
+      "id": "ex_2048",
+      "title": "2048",
+      "platform": "fc",
+      "players": 1,
+      "size": 16400,
+      "sha256": "a91defb25629680b6b329d13f84ac300ba14e00f376e4dadc05ce9af4da2e278",
+      "romUrl": "https://raw.githubusercontent.com/BinBashBanana/webretro/master/embed/roms/2048.nes",
+      "mirrors": [],
+      "cover": "",
+      "desc": "开源自制 2048 · MIT"
+    },
+    {
+      "id": "gh_nes_runner",
+      "title": "NES Runner",
+      "platform": "fc",
+      "players": 1,
+      "size": 81936,
+      "sha256": "1a67bfabdde2d96eacb04eb7f9d17e8da6c082d4976c318315fe31e2d19b4384",
+      "romUrl": "https://github.com/zorchenhimer/nes-runner/releases/download/v1/runner.nes",
+      "mirrors": [],
+      "cover": "",
+      "desc": "开源自制 · 无尽跑酷游戏 · MIT"
+    }
+  ]
+}
