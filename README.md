@@ -1,21 +1,32 @@
-# 红果 TV · 远程游戏库
+# 红果 TV · 私有 ROM 测试库
 
-红果 TV 游戏中心使用的默认远程目录与配套 ROM 仓库。目录与 ROM 同仓自持分发，电视端只需配置一条目录地址即可加载全部游戏，点「下载」后按需把 `.nes` 保存到应用私有目录。
+**私有仓库，仅供本地 / 局域网测试，不对外公开分发。**
 
-## 目录地址
+收录 54 款街机 ROM（CPS1 / CPS2 / NeoGeo），目录与 ROM 同仓存放，配套 `tools/` 下的同步、校验与局域网服务脚本。ROM 版权归各自权利人所有，使用者需自行确认合法持有；仓库不提供任何公开分发渠道。
 
-| 用途 | 地址 |
-| --- | --- |
-| 默认目录（推荐，CDN） | `https://cdn.jsdelivr.net/gh/jycao2/hongguoTV-games@main/games.json` |
-| 备用目录（源站） | `https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/games.json` |
+## 目录结构
 
-在电视「游戏中心 → 设置目录」填入上述地址即可；也可用遥控器直接填手机扫码后在手机端提交。ROM 的 `romUrl` 写相对路径 `roms/<id>.nes`，会随目录地址自动补全，换镜像时无需改清单。
+```
+games.json            红果 TV 目录清单（含 size / sha256 / romUrl）
+roms/cps1/            23 个 CPS1 ZIP
+roms/cps2/             7 个 CPS2 ZIP
+roms/neogeo/          24 个 NeoGeo ZIP
+tools/build_catalog.py 从源清单同步 ROM 并生成 games.json
+tools/verify.py        校验 games.json 与 roms/ 的大小、SHA256
+tools/serve.py         局域网静态服务，供电视端加载目录与 ROM
+```
 
-## 收录内容
+## 电视端测试
 
-共 29 款开源 / 自制 NES 游戏（240p Test Suite、Nova the Squirrel、Thwaite、RHDE、Lj65、2048、openNES-Snake、NES Runner 等），合计约 1.8 MB。原始上游地址与许可信息见 [`tools/upstream-catalog.json`](tools/upstream-catalog.json)。
+仓库为私有，公共 CDN 无法访问，测试走局域网：
 
-**版权声明**：本仓库仅收录上游明确以开源 / 自制 / 允许再分发方式发布的 ROM，不含任何商业游戏 ROM。各 ROM 的版权与许可归各自原作者所有；如需移除请联系仓库维护者。自行导入的 ROM 由使用者自行确认有权使用。
+```bash
+python tools/serve.py 18080
+```
+
+在电视「游戏中心 → 设置目录」填入 `http://<本机局域网IP>:18080/games.json`，保存后自动刷新列表；也可手机扫码提交该地址。
+
+**注意**：电视游戏模块当前内核为 jsnes（仅运行 `.nes`），街机 ZIP 尚未接入对应模拟核心；本仓库用于 ROM 存储、目录与下载链路测试，实际游玩街机需先在电视端接入街机核心。
 
 ## 清单格式
 
@@ -24,38 +35,30 @@
   "version": 1,
   "games": [
     {
-      "id": "my_game_01",
-      "title": "我的游戏",
-      "platform": "fc",
-      "players": 1,
-      "size": 24576,
-      "sha256": "可选，填写后下载会校验",
-      "romUrl": "roms/my_game_01.nes",
-      "mirrors": ["https://.../backup.nes"],
+      "id": "cps1_1941",
+      "title": "1941",
+      "platform": "arcade",
+      "players": 2,
+      "size": 1620686,
+      "sha256": "1a1727cfa6ff651a99e9cc8cf2450d45a2945830b10482b520286cbb163cbb9e",
+      "romUrl": "roms/cps1/1941.zip",
+      "mirrors": [],
       "cover": "",
-      "desc": "小霸王"
+      "desc": "CPS1 街机"
     }
   ]
 }
 ```
 
-- `id`：`[A-Za-z0-9_-]{1,64}`，同 id 时后加载的条目覆盖先加载的；
-- `platform`：`fc`（小霸王 / 红白机）或 `arcade`（街机），也兼容中文；
+- `id`：`[A-Za-z0-9_-]{1,64}`，同 id 时后加载覆盖先加载；
+- `platform`：`arcade`（街机）或 `fc`（小霸王 / 红白机）；
 - `romUrl` / `mirrors` / `cover`：支持绝对 URL 或相对目录地址的路径；
-- `sha256`：可选，填了会在 ROM 下载完成后校验完整性。
-
-## 自定义 ROM
-
-不改动本仓库也能玩自己的 ROM，两种方式：
-
-1. **手机扫码上传**：电视「游戏中心 → 自定义 ROM 导入」展示二维码，手机扫码选择 `.nes` 文件发送到电视，电视保存并直接加入「自定义」分类，支持删除。
-2. **本机扫描**：电视「导入 ROM」扫描 `/sdcard/HongguoGames` 与 `/sdcard/Download/HongguoGames` 下的 `.nes` 文件。
-3. **自建远端目录**：Fork 本仓库，把 `.nes` 放进 `roms/` 并在 `games.json` 追加条目，电视「设置目录」指向你自己的 `games.json`。
+- `sha256`：可选，填写后 ROM 下载完成会校验完整性。
 
 ## 维护与校验
 
 ```bash
-# 重新拉取上游 ROM 并生成 games.json（校验 SHA256）
+# 从源仓库同步 ROM 并重新生成 games.json（校验大小）
 python tools/build_catalog.py
 
 # 校验 games.json 与 roms/ 中每个文件的大小、SHA256 是否一致
