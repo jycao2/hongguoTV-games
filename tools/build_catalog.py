@@ -95,7 +95,11 @@ def entry_for(rel):
         "size": len(data),
         "sha256": hashlib.sha256(data).hexdigest(),
         "romUrl": rel.replace(os.sep, "/"),
-        "mirrors": [],
+        # 备用下载源：目录走 jsDelivr 时，超过 20MB 的 ROM 会失败并回退到这些地址
+        "mirrors": [
+            "https://ghproxy.net/https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/" + rel.replace(os.sep, "/"),
+            "https://raw.githubusercontent.com/jycao2/hongguoTV-games/main/" + rel.replace(os.sep, "/"),
+        ],
         "cover": "covers/%s.jpg" % gid if os.path.isfile(os.path.join(ROOT, "covers", gid + ".jpg")) else "",
         "desc": "%s · %s" % (base_desc, en) if en else base_desc,
     }
