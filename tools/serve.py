@@ -15,14 +15,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
 def lan_ip():
-    try:
-        s = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
-        s.connect(("192.168.1.1", 80))
-        ip = s.getsockname()[0]
-        s.close()
-        return ip
-    except Exception:
-        return "0.0.0.0"
+    # 多网卡环境（同时有以太网和 Wi-Fi）下 UDP 探测可能命中错误的网卡，
+    # 直接监听所有地址，由调用方按实际网段 IP 访问。
+    return "0.0.0.0"
 
 
 class QuietHandler(http.server.SimpleHTTPRequestHandler):
